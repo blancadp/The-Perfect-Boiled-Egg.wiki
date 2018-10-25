@@ -1,3 +1,7 @@
+Hello ! 
+
+We're Victor Garcia, Pol Dominguez and Blanca Dávalos.
+
 This project proposes the use of a motherboard programmed in Arduino and connected to an electrical circuit, in order to fulfill a certain function.
 
 In our case, the objective function is to cook an egg. For this we use 3 LEDs that determine 3 cooking states. These states are, soft-cooked, medium-cooked, and hard-cooked, which are achieved by cooking the egg 5 minutes, 8 minutes or 10 minutes respectively.
